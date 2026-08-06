@@ -18,7 +18,7 @@ export const projects: Project[] = [
         category: "Brand Identity",
         description:
             "Full brand system for a Harare printing and branding studio — logo, color palette, typography, and print collateral.",
-        image: "/projects/mesam-prints.jpg",
+        image: "/projects/mesam-prints.png",
         year: "2026",
         role: "Founder & Creative Director",
         overview:
